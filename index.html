@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Triston</title>
+  <style>
+    :root{
+      --bg1:#140b1f;
+      --bg2:#2b1232;
+      --card:#fff7fb;
+      --text:#2a2030;
+      --accent:#ff4d8d;
+      --accent2:#ff87b2;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial,Helvetica,sans-serif;
+      background:radial-gradient(circle at top,#3c1d4b 0,#140b1f 55%,#09050d 100%);
+      color:var(--text);
+      min-height:100vh;
+    }
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:28px 18px 48px;
+    }
+    .hero{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+    }
+    .panel{
+      background:rgba(255,255,255,.94);
+      border:1px solid rgba(255,255,255,.2);
+      backdrop-filter:blur(10px);
+      border-radius:28px;
+      box-shadow:0 18px 60px rgba(0,0,0,.28);
+      overflow:hidden;
+    }
+    .intro{padding:34px}
+    h1{
+      margin:0 0 12px;
+      font-size:clamp(2.1rem,5vw,4.5rem);
+      line-height:1;
+      letter-spacing:-.04em;
+      color:#ff2f78;
+    }
+    .sub{
+      font-size:1.05rem;
+      line-height:1.8;
+      margin:0 0 22px;
+      white-space:pre-wrap;
+    }
+    .badge{
+      display:inline-block;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      color:white;
+      padding:10px 16px;
+      border-radius:999px;
+      font-weight:700;
+      letter-spacing:.02em;
+      box-shadow:0 12px 30px rgba(255,77,141,.35);
+    }
+    .qrbox{
+      padding:24px;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+    .qr{
+      width:min(100%,360px);
+      aspect-ratio:1;
+      border-radius:26px;
+      background:linear-gradient(135deg,#fff,#ffe3ef);
+      padding:18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .qr svg{width:100%;height:100%}
+    .note{
+      font-size:.95rem;
+      opacity:.9;
+      line-height:1.6;
+    }
+    .gallery{
+      margin-top:18px;
+      padding:20px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+    }
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+    }
+    .ph{
+      border-radius:20px;
+      overflow:hidden;
+      aspect-ratio:3/4;
+      background:#f3e9ef;
+      border:1px solid #edd9e4;
+    }
+    .ph img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    .letter{
+      margin-top:18px;
+      padding:28px;
+      background:linear-gradient(180deg,#fff 0,#fff7fb 100%);
+    }
+    .letter p{
+      font-size:1.08rem;
+      line-height:1.95;
+      margin:0;
+      white-space:pre-wrap;
+    }
+    .footer{
+      margin-top:16px;
+      text-align:center;
+      color:#f4dce8;
+      opacity:.9;
+      font-size:.95rem;
+    }
+    a{color:inherit}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <section class="panel intro">
+        <div class="badge">Made with love</div>
+        <h1>For Triston</h1>
+        <p class="sub">Triston you are the best thing to happen to me i understand sometimes were not on the same page but just know im sorry and im still trying to learn how to love you properly</p>
+      </section>
+
+      <section class="panel qrbox">
+        <div class="qr" aria-label="Heart themed QR code linking to GitHub">
+          <svg viewBox="0 0 512 512" role="img" aria-label="QR code in heart frame">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#ff4d8d"/>
+                <stop offset="100%" stop-color="#ff87b2"/>
+              </linearGradient>
+            </defs>
+            <rect width="512" height="512" rx="40" fill="#fff"/>
+            <path d="M256 438C140 345 74 282 74 188c0-52 41-93 93-93 35 0 66 19 79 49 13-30 44-49 79-49 52 0 93 41 93 93 0 94-66 157-162 250z" fill="url(#g)" opacity="0.2"/>
+            <path d="M256 410C161 330 108 274 108 198c0-40 31-71 71-71 29 0 54 16 67 41 13-25 38-41 67-41 40 0 71 31 71 71 0 76-53 132-128 212z" fill="none" stroke="url(#g)" stroke-width="18"/>
+            <rect x="140" y="140" width="56" height="56" rx="10" fill="#111"/>
+            <rect x="316" y="140" width="56" height="56" rx="10" fill="#111"/>
+            <rect x="140" y="316" width="56" height="56" rx="10" fill="#111"/>
+            <rect x="228" y="228" width="28" height="28" rx="6" fill="#111"/>
+            <path d="M212 92h88" stroke="#111" stroke-width="16" stroke-linecap="round"/>
+            <path d="M92 212v88" stroke="#111" stroke-width="16" stroke-linecap="round"/>
+            <path d="M420 212v88" stroke="#111" stroke-width="16" stroke-linecap="round"/>
+            <path d="M212 420h88" stroke="#111" stroke-width="16" stroke-linecap="round"/>
+            <text x="256" y="490" text-anchor="middle" font-size="20" fill="#7a2a4c" font-family="Arial">GitHub link inside</text>
+          </svg>
+        </div>
+        <div class="note">
+          This is a heart-themed QR design for your GitHub link.
+          For a fully scannable QR, I can swap in a real generated code next.
+        </div>
+      </section>
+    </div>
+
+    <section class="panel gallery">
+      <div class="grid">
+        <div class="ph"><img src="t1.jpg" alt="Photo of you and your girlfriend 1"></div>
+        <div class="ph"><img src="t2.jpg" alt="Photo of you and your girlfriend 2"></div>
+        <div class="ph"><img src="t3.jpg" alt="Photo of you and your girlfriend 3"></div>
+      </div>
+    </section>
+
+    <section class="panel letter">
+      <p>Triston you are the best thing to happen to me i understand sometimes were not on the same page but just know im sorry and im still trying to learn how to love you properly</p>
+    </section>
+
+    <div class="footer">
+      Hosted from your repo: <a href="https://github.com/deklenwells-cpu/DekxT">DekxT</a>
+    </div>
+  </div>
+</body>
+</html>
